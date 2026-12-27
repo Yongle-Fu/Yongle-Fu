@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="287" height="22" viewBox="0 0 287 22" font-family="monospace" font-size="12" text-anchor="middle" fill="white">
+  <rect x="0" width="58" height="22" rx="5" fill="#86551a"/>
+  <text x="29" y="15">C ABI</text>
+  <rect x="63" width="82" height="22" rx="5" fill="#86551a"/>
+  <text x="104" y="15">Rust FFI</text>
+  <rect x="150" width="50" height="22" rx="5" fill="#86551a"/>
+  <text x="175" y="15">PyO3</text>
+  <rect x="205" width="82" height="22" rx="5" fill="#86551a"/>
+  <text x="246" y="15">Dart FFI</text>
+</svg>

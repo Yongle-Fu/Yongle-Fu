@@ -2,32 +2,25 @@
 
 **SDK engineer at [BrainCo](https://github.com/BrainCoTech)** · [简体中文](README.zh-CN.md)
 
-I build cross-platform SDKs and developer tools for brain-computer interfaces and robotics. My favorite part of the job is turning a device protocol into an API that feels natural in the language you're already using.
+I build software for **brain-computer interfaces and robotics**. My favorite part is getting from a device protocol to a few lines of code that read a signal or move a motor.
 
 ### What I work on
 
-- 🧠 **Biosignals** — Getting EEG and EMG data from sensors into applications, with timing intact.
-- 🦾 **Robotics** — Connecting motion commands, sensor feedback and control software.
-- 🦀 **Rust** — Sharing a native core across Python, mobile and desktop applications.
-- 🔌 **Embedded systems** — Working across firmware, device protocols and wireless connections.
-- 🛠️ **Developer tools** — Writing examples and automating builds and tests across platforms.
+🧠 **Biosignals** · I work on EEG and EMG streaming, especially how to keep samples in sync across devices.
 
-Lately I've been exploring where AI can help with debugging, especially when a problem spans firmware and application code.
+🦾 **Robotics** · I build interfaces for sending motion commands and reading back what the hardware actually did.
 
-### Tech stack
+🦀 **Cross-platform SDKs** · I use Rust for the shared core and design bindings that feel at home in Python, mobile apps and desktop tools.
 
-| Area | Technologies |
-| --- | --- |
-| Languages | ![Rust, C/C++, Python, TypeScript](assets/stack-0.svg) |
-| Mobile & desktop | ![Swift, Kotlin, Flutter, Electron](assets/stack-1.svg) |
-| Systems | ![Linux, Serial, TCP/UDP, CMake](assets/stack-2.svg) |
-| Robotics | ![ROS 2, CAN, EtherCAT, Modbus, BLE](assets/stack-3.svg) |
-| Bindings | ![C ABI, Rust FFI, PyO3, Dart FFI](assets/stack-4.svg) |
-| Tooling | ![Git, GitHub Actions, CI/CD](assets/stack-5.svg) |
+### Tools I reach for
 
-### Let's connect
+![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg) ![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
 
-Working on hardware or a cross-platform library? [Start a conversation](https://github.com/Yongle-Fu/Yongle-Fu/issues/new) — I'd love to hear what you're building.
+I spend a lot of time debugging across firmware and apps. Lately I've been exploring how AI agents can help turn a tricky bug into a repeatable test.
+
+---
+
+**Let's talk** · I'm always up for swapping notes on Rust, hardware or API design.
 
 <details>
 <summary>☕ Buy me a coffee</summary>
@@ -39,7 +32,3 @@ If you found my work useful, you can buy me a coffee. Thanks for your support!
 | <img src="./assets/wechat-pay.png" width="180" alt="WeChat Pay QR code"> | <img src="./assets/alipay.png" width="180" alt="Alipay QR code"> |
 
 </details>
-
----
-
-*Building software that brings intelligent hardware to life.*

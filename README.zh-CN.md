@@ -2,32 +2,25 @@
 
 **[BrainCo](https://github.com/BrainCoTech) SDK 工程师** · [English](https://github.com/Yongle-Fu)
 
-我为脑机接口和机器人开发跨平台 SDK 和开发工具。我最喜欢的工作，是把复杂的设备协议封装成 API，让开发者用自己熟悉的语言就能自然地操作硬件。
+我做**脑机接口和机器人**相关的软件开发。我喜欢把复杂的设备协议封装起来，让开发者只用几行代码就能读到信号，或者让电机转起来。
 
 ### 我在做什么
 
-- 🧠 **生物信号** — 采集脑电和肌电数据，关注数据传输中的时序和同步。
-- 🦾 **机器人** — 让控制软件能下发运动指令，实时获取传感器反馈。
-- 🦀 **Rust** — 让 Python、移动端和桌面端应用共用一套底层实现。
-- 🔌 **嵌入式系统** — 参与固件和设备协议开发，处理无线连接问题。
-- 🛠️ **开发工具** — 编写接入示例，让多平台构建和测试自动运行。
+🧠 **生物信号** · 在采集和传输脑电、肌电信号时，我尤其关注多台设备的数据怎么在时间上对齐。
 
-最近我也在探索怎么用 AI 辅助调试，尤其是那些需要同时排查固件和应用代码的问题。
+🦾 **机器人** · 我开发运动控制接口，让开发者既能发出指令，也能从反馈中看出硬件实际做了什么。
 
-### 常用技术
+🦀 **跨平台 SDK** · 我用 Rust 实现共用的底层逻辑，再根据 Python、移动端和桌面端各自的开发习惯设计接口。
 
-| 方向 | 技术 |
-| --- | --- |
-| 编程语言 | ![Rust, C/C++, Python, TypeScript](assets/stack-0.svg) |
-| 移动端与桌面端 | ![Swift, Kotlin, Flutter, Electron](assets/stack-1.svg) |
-| 系统开发 | ![Linux, Serial, TCP/UDP, CMake](assets/stack-2.svg) |
-| 机器人与通信 | ![ROS 2, CAN, EtherCAT, Modbus, BLE](assets/stack-3.svg) |
-| 跨语言绑定 | ![C ABI, Rust FFI, PyO3, Dart FFI](assets/stack-4.svg) |
-| 开发工具 | ![Git, GitHub Actions, CI/CD](assets/stack-5.svg) |
+### 常用工具
 
-### 交流
+![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg) ![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
 
-如果你也在做硬件开发或跨平台库，欢迎[开个 Issue](https://github.com/Yongle-Fu/Yongle-Fu/issues/new)，聊聊你在做的东西和遇到的问题。
+我经常在固件和应用之间来回排查问题。最近在尝试用 AI 智能体把难复现的问题变成可以反复运行的测试。
+
+---
+
+**欢迎交流** · 如果你也喜欢 Rust、硬件开发或 API 设计，欢迎一起聊聊。
 
 <details>
 <summary>☕ 请我喝杯咖啡</summary>
@@ -39,7 +32,3 @@
 | <img src="./assets/wechat-pay.png" width="180" alt="WeChat Pay QR code"> | <img src="./assets/alipay.png" width="180" alt="Alipay QR code"> |
 
 </details>
-
----
-
-*写软件，让智能硬件动起来。*

@@ -2,25 +2,25 @@
 
 **SDK engineer at [BrainCo](https://github.com/BrainCoTech)** · [简体中文](README.zh-CN.md)
 
-I build software for **brain-computer interfaces and robotics**. My favorite part is getting from a device protocol to a few lines of code that read a signal or move a motor.
+I build SDKs for **brain-computer interfaces and robotics**. My favorite test for a new API is to write the first example. How much code does it take to read a signal or move a motor?
 
 ### What I work on
 
-🧠 **Biosignals** · I work on EEG and EMG streaming, especially how to keep samples in sync across devices.
+🧠 **Biosignals** · Streaming EEG and EMG data and keeping samples in sync across devices.
 
-🦾 **Robotics** · I build interfaces for sending motion commands and reading back what the hardware actually did.
+🦾 **Robotics** · Making it easy to compare the motion you commanded with the motion you measured.
 
-🦀 **Cross-platform SDKs** · I use Rust for the shared core and design bindings that feel at home in Python, mobile apps and desktop tools.
+🦀 **Cross-platform SDKs** · Sharing a Rust core across Python, mobile and desktop apps.
+
+I also [contribute to open source](https://github.com/deviceplug/btleplug/pull/521) when I run into problems in the libraries I use. Lately I've been experimenting with AI agents to turn hard-to-reproduce bugs into regression tests.
 
 ### Tools I reach for
 
 ![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg) ![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
 
-I spend a lot of time debugging across firmware and apps. Lately I've been exploring how AI agents can help turn a tricky bug into a repeatable test.
-
 ---
 
-**Let's talk** · I'm always up for swapping notes on Rust, hardware or API design.
+If you're building a hardware SDK, I'd love to hear which part of the API took you the longest to get right.
 
 <details>
 <summary>☕ Buy me a coffee</summary>

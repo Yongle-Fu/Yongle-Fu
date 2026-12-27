@@ -2,25 +2,25 @@
 
 **[BrainCo](https://github.com/BrainCoTech) SDK 工程师** · [English](https://github.com/Yongle-Fu)
 
-我做**脑机接口和机器人**相关的软件开发。我喜欢把复杂的设备协议封装起来，让开发者只用几行代码就能读到信号，或者让电机转起来。
+我为**脑机接口和机器人**开发 SDK。设计完一套 API，我喜欢先写个最简单的示例，看看读到一段信号、让电机转起来，到底要写多少行代码。
 
 ### 我在做什么
 
-🧠 **生物信号** · 在采集和传输脑电、肌电信号时，我尤其关注多台设备的数据怎么在时间上对齐。
+🧠 **生物信号** · 采集和传输脑电、肌电信号，解决多台设备之间的时间同步问题。
 
-🦾 **机器人** · 我开发运动控制接口，让开发者既能发出指令，也能从反馈中看出硬件实际做了什么。
+🦾 **机器人** · 设计运动控制接口，让开发者方便地对比目标动作和实际运动。
 
-🦀 **跨平台 SDK** · 我用 Rust 实现共用的底层逻辑，再根据 Python、移动端和桌面端各自的开发习惯设计接口。
+🦀 **跨平台 SDK** · 用 Rust 写一套核心逻辑，供 Python、移动端和桌面端应用共用。
+
+遇到依赖库里的问题，我也会[给开源项目提交修复](https://github.com/deviceplug/btleplug/pull/521)。最近在尝试用 AI 智能体把偶尔才出现的故障变成能稳定复现的回归测试。
 
 ### 常用工具
 
 ![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg) ![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
 
-我经常在固件和应用之间来回排查问题。最近在尝试用 AI 智能体把难复现的问题变成可以反复运行的测试。
-
 ---
 
-**欢迎交流** · 如果你也喜欢 Rust、硬件开发或 API 设计，欢迎一起聊聊。
+如果你也在做硬件 SDK，很想听听你在哪个接口上花的心思最多。
 
 <details>
 <summary>☕ 请我喝杯咖啡</summary>

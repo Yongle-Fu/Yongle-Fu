@@ -4,13 +4,13 @@
 
 我是 Yongle Fu，在 [BrainCo](https://github.com/BrainCoTech) 做跨平台 SDK 开发，主要负责脑电（EEG）、肌电（EMG）信号采集和灵巧手控制。
 
-我喜欢追查那些只有接上设备才容易发现的问题。比如，为什么蓝牙会在采集过程中断开？同一条指令下，为什么仿真和真实灵巧手的关节运动会有差异？
+我也为这些 SDK 编写接入指南。比如，如何用 Python 读取 [EDU 手套](https://app.brainco.cn/docs/edu/glove/)的手指弯曲度和 IMU 数据，或者用 Python、C、C++ 控制 [Delta 三指手](https://app.brainco.cn/docs/delta/)。
 
 ### 精选项目
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
-| 通过 CAN FD 或 Modbus 控制 Revo 3 灵巧手 | [Revo 3 ROS 2 驱动](https://github.com/BrainCoTech/brainco_revo3_ros2) |
+| 控制 Revo 3 灵巧手 | [SDK 指南](https://app.brainco.cn/docs/revo3/) · [ROS 2 驱动](https://github.com/BrainCoTech/brainco_revo3_ros2) |
 | 试用 Revo 1 和 Revo 2 的 SDK | [灵巧手 SDK 示例](https://github.com/BrainCoTech/brainco-hand-sdk) |
 | 集成 Crimson SDK | [预编译库](https://github.com/BrainCoTech/crimson-sdk-prebuild) |
 | 用 Arduino 开发 BrainAI 应用 | [NeuroMaster 示例](https://github.com/Yongle-Fu/brain_arduino) |

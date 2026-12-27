@@ -4,13 +4,13 @@
 
 I'm an SDK engineer at [BrainCo](https://github.com/BrainCoTech). I build cross-platform tools for recording EEG and EMG signals and controlling dexterous robotic hands.
 
-I like working on the parts you notice when they go wrong — a Bluetooth connection that drops mid-recording, or a joint that moves differently in simulation and on the real hand.
+I also write the guides that go with these SDKs. Two examples are reading finger bend and IMU data from an [EDU glove](https://app.brainco.cn/docs/edu/glove/) in Python and controlling a [Delta three-finger hand](https://app.brainco.cn/docs/delta/) from Python, C or C++ (both guides in Chinese).
 
 ### Selected projects
 
 | If you want to… | Start here |
 | --- | --- |
-| Control a Revo 3 hand over CAN FD or Modbus | [Revo 3 ROS 2 driver](https://github.com/BrainCoTech/brainco_revo3_ros2) |
+| Control a Revo 3 hand | [SDK guide](https://app.brainco.cn/docs/revo3/en/) · [ROS 2 driver](https://github.com/BrainCoTech/brainco_revo3_ros2) |
 | Try the Revo 1 and 2 SDKs | [Hand SDK examples](https://github.com/BrainCoTech/brainco-hand-sdk) |
 | Integrate the Crimson SDK | [Prebuilt libraries](https://github.com/BrainCoTech/crimson-sdk-prebuild) |
 | Explore BrainAI with Arduino | [NeuroMaster examples](https://github.com/Yongle-Fu/brain_arduino) |

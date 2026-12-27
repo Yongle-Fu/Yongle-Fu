@@ -75,6 +75,17 @@ turning complex intelligent hardware into stable, developer-friendly software in
 
 - GitHub: https://github.com/Yongle-Fu
 
+<details>
+<summary>☕ Buy me a coffee</summary>
+
+If you found my work useful, you can buy me a coffee. Thanks for your support!
+
+| WeChat Pay · 微信支付 | Alipay · 支付宝 |
+| :---: | :---: |
+| <img src="./assets/wechat-pay.png" width="180" alt="WeChat Pay QR code"> | <img src="./assets/alipay.png" width="180" alt="Alipay QR code"> |
+
+</details>
+
 ---
 
 > *Designing stable, predictable SDKs for long-term hardware evolution.*

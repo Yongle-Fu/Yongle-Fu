@@ -16,7 +16,7 @@
 
 ### 常用工具
 
-![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg) ![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
+![Rust](assets/tools/rust.svg) ![C++](assets/tools/cplusplus.svg) ![Python](assets/tools/python.svg) ![TypeScript](assets/tools/typescript.svg) ![Swift](assets/tools/swift.svg) ![Kotlin](assets/tools/kotlin.svg)<br>![Flutter](assets/tools/flutter.svg) ![Linux](assets/tools/linux.svg) ![ROS 2](assets/tools/ros.svg) ![Bluetooth](assets/tools/bluetooth.svg) ![CMake](assets/tools/cmake.svg) ![Git](assets/tools/git.svg)
 
 ---
 
